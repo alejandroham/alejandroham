@@ -43,9 +43,12 @@ Plataforma para digitalizar los procesos administrativos de una institución pú
 
 ## Experiencia
 
-- **Encargado TI corporativo**, Centro de Formación Técnica Estatal del Biobío (mayo de 2024 a septiembre de 2026): planificación y ejecución de proyectos tecnológicos internos para tres sedes. Desde junio de 2026, apoyo informático.
-- **Docencia técnico profesional** en programación y tecnología (2022 a 2024): coordinación de iniciativas de innovación.
-- **Diplomado** en Innovación y Transferencia Tecnológica Aplicada (2024).
+- **Encargado corporativo de Informática y Transparencia Activa**, Centro de Formación Técnica Estatal del Biobío (enero a septiembre de 2026): planificación de iniciativas TI para tres sedes, equipo, presupuesto y proveedores. Desde junio, apoyo informático.
+- **Encargado de Informática y Transparencia Activa**, misma institución (mayo de 2024 a diciembre de 2025): centro de datos, redes y más de $35 millones de pesos de ahorro en infraestructura.
+- **Docencia técnico profesional** en programación y tecnología (2022 a 2024): coordinación de proyectos de innovación.
+- **Control de tráfico**, HoldTech para WOM Chile (2019 a 2021): tiempos y dotación de más de 250 ejecutivos.
+- **Planificación de corto plazo**, Anglo American Mantoverde (2013 a 2014).
+- **Diplomado** en Innovación y Transferencia Tecnológica Aplicada (2023).
 
 ## Contacto
 
