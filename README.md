@@ -43,7 +43,7 @@ Plataforma para digitalizar los procesos administrativos de una institución pú
 
 ## Experiencia
 
-- **Encargado TI**, Centro de Formación Técnica Estatal del Biobío (2024 a la actualidad): planificación y ejecución de proyectos tecnológicos internos.
+- **Encargado TI corporativo**, Centro de Formación Técnica Estatal del Biobío (mayo de 2024 a septiembre de 2026): planificación y ejecución de proyectos tecnológicos internos para tres sedes. Desde junio de 2026, apoyo informático.
 - **Docencia técnico profesional** en programación y tecnología (2022 a 2024): coordinación de iniciativas de innovación.
 - **Diplomado** en Innovación y Transferencia Tecnológica Aplicada (2024).
 
